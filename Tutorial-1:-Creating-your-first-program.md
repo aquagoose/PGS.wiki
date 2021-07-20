@@ -99,4 +99,4 @@ if __name__ == "__main__":
     game.run(60)
 ```
 
-If that's all working, great job! You can now move on to the [next tutorial]() if you'd like.
+If that's all working, great job! You can now move on to the [next tutorial](https://github.com/ohtrobinson/PGS/wiki/Tutorial-2:-Drawing-Images-&-Sprites) if you'd like.
