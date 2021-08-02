@@ -1,10 +1,8 @@
-PLEASE NOTE: This installation guide has not yet been tested, so it may contain more steps than necessary, or may not work at all. It _should_ work however.
-
 ## Prerequisites
 Before installing the PGS, you must have the following:
-* Python 3.9 or above (I have not tested earlier versions)
+* Python 3.8 or above (I have not tested earlier versions)
 * pip
-* Microsoft Windows 10 or above
+* Microsoft Windows 7 or above
 
 ## Installation
 1. The PGS relies heavily on the .NET ecosystem. If you do not already have it installed, you must install it. Head to https://dotnet.microsoft.com/download  and download the .NET 5.0 SDK. Do not download the runtime, or the .NET Core or .NET Framework versions.
