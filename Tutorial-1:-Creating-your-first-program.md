@@ -99,6 +99,6 @@ if __name__ == "__main__":
     game.run(60)
 ```
 
-**You can find commented source code for this application [here!](https://github.com/ohtrobinson/PGS/tree/master/Examples/Tutorials/1 - BasicWindow.py)**
+You can find commented source code for this application [here!](https://github.com/ohtrobinson/PGS/tree/master/Examples/Tutorials/1 - BasicWindow.py)
 
 If that's all working, great job! You can now move on to the [next tutorial](https://github.com/ohtrobinson/PGS/wiki/Tutorial-2:-Drawing-Images-&-Sprites) if you'd like.
