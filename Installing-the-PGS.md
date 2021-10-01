@@ -1,6 +1,6 @@
 ## Prerequisites
 Before installing the PGS, you must have the following:
-* Python 3.8 or above (I have not tested earlier versions)
+* Python 3.9 or above (I have not tested earlier versions)
 * pip
 * Microsoft Windows 7 or above
 
